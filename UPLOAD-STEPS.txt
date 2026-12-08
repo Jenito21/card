@@ -1,0 +1,6 @@
+1. Download index.html and qr-small.png.
+2. On your Mac, open github.com/Jenito21/card in Chrome.
+3. Click "Add file" > "Upload files".
+4. Drag both files in from your Downloads folder. index.html replaces the old one.
+5. Scroll down and click the green "Commit changes" button.
+6. Wait 2 to 3 minutes, then reload jenito21.github.io/card/ (Cmd+Shift+R to skip the old copy).

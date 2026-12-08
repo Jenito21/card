@@ -23,7 +23,11 @@ body{min-height:100vh;background:#0b1a2b;display:flex;justify-content:center;ali
 h1{font-family:Georgia,serif;font-weight:400;font-size:31px;background:linear-gradient(135deg,var(--gold),var(--gold2),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:12px}
 .titles p{font-size:15.5px;line-height:1.5}
 hr{border:0;height:1px;background:var(--gold);margin:22px 6px}
-.rows{text-align:left;padding:0 4px}
+.rows{position:relative;text-align:left;padding:0 4px}
+.rows a.short{padding-right:80px;white-space:nowrap;word-break:normal;font-size:14.5px}
+.qr{position:absolute;right:4px;top:6px;width:72px;height:72px;padding:4px;background:#F5F3ED;border:1.5px solid var(--gold);border-radius:3px}
+.qr img{width:100%;height:100%;display:block;image-rendering:pixelated}
+@media(max-width:380px){.rows a.short{padding-right:64px;font-size:13.5px;gap:10px}.qr{width:58px;height:58px;padding:3px;top:10px}}
 .rows a{display:flex;align-items:center;gap:14px;color:var(--pearl);text-decoration:none;font-size:15.5px;padding:7px 0;word-break:break-all}
 .rows svg{flex:none;width:24px;height:24px;fill:none;stroke:var(--gold);stroke-width:1.6;stroke-linejoin:round}
 .save{display:block;margin:24px 4px 20px;padding:15px;border-radius:4px;background:linear-gradient(135deg,var(--gold),var(--gold2),var(--gold));color:var(--blue);font-weight:700;font-size:16px;letter-spacing:.6px;text-decoration:none}
@@ -41,8 +45,9 @@ hr{border:0;height:1px;background:var(--gold);margin:22px 6px}
  <div class="titles"><p>City Councillor</p><p>Former Lord Mayor of Port Louis</p><p>Blockchain Specialist</p></div>
  <hr>
  <div class="rows">
-  <a href="tel:+23052573579"><svg viewBox="125 226 40 36"><path d="M132 232 L137 230 L143 238 L140 242 Q144 249 151 250 L155 246 L162 251 L159 257 Q140 260 132 239 Z"/></svg>+230 5257 3579</a>
-  <a href="mailto:jenitoseedoo@gmail.com"><svg viewBox="129 265 32 28"><rect x="133" y="271" width="24" height="16" rx="2"/><path d="M133 272 L145 281 L157 272"/></svg>jenitoseedoo@gmail.com</a>
+  <a class="qr" href="qr.html" aria-label="Show my QR code"><img src="qr-small.png" alt="QR code to my card"></a>
+  <a class="short" href="tel:+23052573579"><svg viewBox="125 226 40 36"><path d="M132 232 L137 230 L143 238 L140 242 Q144 249 151 250 L155 246 L162 251 L159 257 Q140 260 132 239 Z"/></svg>+230 5257 3579</a>
+  <a class="short" href="mailto:jenitoseedoo@gmail.com"><svg viewBox="129 265 32 28"><rect x="133" y="271" width="24" height="16" rx="2"/><path d="M133 272 L145 281 L157 272"/></svg>jenitoseedoo@gmail.com</a>
   <a href="https://www.linkedin.com/in/jenitoseedoo"><svg viewBox="131 297 28 28"><rect x="135" y="301" width="20" height="20" rx="2"/><text x="145" y="316" font-size="14" font-weight="bold" fill="#D4B978" stroke="none" text-anchor="middle" font-family="Arial">in</text></svg>www.linkedin.com/in/jenitoseedoo</a>
  </div>
  <a class="save" href="Jenito-Seedoo.vcf" download>+ SAVE TO CONTACTS</a>
